@@ -1,0 +1,50 @@
+#to check container image
+docker ps
+
+#to oper sql server through command line
+docker exec -it postgres_db psql -U postgres -d master_data_db
+
+#
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
